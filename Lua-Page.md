@@ -1,4 +1,6 @@
-_Here you will find the documentation for Lua files._
-Portal:
+_Here you will find the documentations for Lua files._
+## Directories
+[RLua Page](https://github.com/Allazeu/api/wiki/ROBLOX-Lua-Page) - Specific APIs in ROBLOX Lua
+## Portal:
 
 [EventModule](https://github.com/Allazeu/api/wiki/EventModule) - Incorporates events and handlers
