@@ -1,4 +1,3 @@
-# Lua Page
 _Here you will find the documentation for Lua files._
 
 ***ROBLOX Page***
