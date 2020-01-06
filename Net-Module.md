@@ -31,7 +31,7 @@ Example: `Net:encode({bruh = 69}); -- returns {"bruh" : 69}`
 # Trivia
 * This is the first API on here that has code that was ["borrowed"](https://github.com/rxi/json.lua/blob/master/json.lua)
 
-* There is a remark comment around [line 409](https://github.com/Allazeu/api/blob/4e89c9dc0870741372cd5a48658e50a43fea8e3f/Lua/Net.lua#L409) that states compares how large the "borrowed" code was compared to the core API.
+* There is a remark comment around [line 409](https://github.com/Allazeu/api/blob/4e89c9dc0870741372cd5a48658e50a43fea8e3f/Lua/Net.lua#L409) that compares how large the "borrowed" code was compared to the core API.
 
 * All methods on this API are lowercase
 
